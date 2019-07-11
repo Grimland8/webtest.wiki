@@ -24,7 +24,7 @@ Oranges | A spherical, orange-colored sweet ... | Fruit    | Navel
    <th>Temp</th>
    <th>Tundra</th>
    <th>Arctic</th>
- <th>|</th>
+ <th>&nbsp;</th>
 <th>Dirt</th>
 <th>Snow</th>
 <th>Sand</th>
@@ -33,7 +33,7 @@ Oranges | A spherical, orange-colored sweet ... | Fruit    | Navel
 <th>Forest</th>
 <th>Stones</th>
 <th>Gravel</th>
-<th>|</th>
+<th>&nbsp;</th>
 <th>Allowed</th>
 </tr>
 </thead>
