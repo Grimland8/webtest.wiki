@@ -19,6 +19,7 @@ Oranges | A spherical, orange-colored sweet ... | Fruit    | Navel
 </colgroup>
 <thead>
 <tr class="header">
+   <th></th>
    <th>Arid</th>
    <th>Temp</th>
    <th>Tundra</th>
@@ -38,6 +39,12 @@ Oranges | A spherical, orange-colored sweet ... | Fruit    | Navel
 </thead>
 <tbody>
 <tr>
+<td markdown="span">Collectable-CORN</td>
+<td markdown="span">x</td>
+<td markdown="span">x</td>
+<td markdown="span">x</td>
+<td markdown="span">x</td>
+<td markdown="span">|</td>
 <td markdown="span">x</td>
 <td markdown="span">x</td>
 <td markdown="span">x</td>
@@ -46,13 +53,8 @@ Oranges | A spherical, orange-colored sweet ... | Fruit    | Navel
 <td markdown="span">x</td>
 <td markdown="span">x</td>
 <td markdown="span">x</td>
-<td markdown="span">x</td>
-<td markdown="span">x</td>
-<td markdown="span">x</td>
-<td markdown="span">x</td>
-<td markdown="span">x</td>
-<td markdown="span">x</td>
-<td markdown="span">x</td>
+<td markdown="span">|</td>
+<td markdown="span">Riverside, Lakeside</td>
 </tr>
 </tbody>
 </table>
