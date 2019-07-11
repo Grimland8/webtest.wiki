@@ -11,3 +11,31 @@ Kiwis   | A small, hairy-skinned sweet ...      | Fruit    | Golden
 Oranges | A spherical, orange-colored sweet ... | Fruit    | Navel
 
 <div class="datatable-end"></div>
+
+<table>
+<colgroup>
+<col width="30%" />
+<col width="70%" />
+</colgroup>
+<thead>
+<tr class="header">
+   <th>Arid</th>
+   <th>Temp</th>
+   <th>Tundra</th>
+   <th>Arctic</th>
+ <th>|</th>
+<th>|</th>
+<th>|</th>
+<th>|</th>
+<th>|</th>
+<th>|</th>
+<th>|</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td markdown="span">First column **fields**</td>
+<td markdown="span">Some descriptive text. This is a markdown link to [Google](http://google.com). Or see [some link][mydoc_tags].</td>
+</tr>
+</tbody>
+</table>
