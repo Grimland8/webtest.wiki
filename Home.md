@@ -43,16 +43,16 @@ Oranges | A spherical, orange-colored sweet ... | Fruit    | Navel
 <td markdown="span">x</td>
 <td markdown="span">x</td>
 <td markdown="span">x</td>
-<td markdown="span">x</td>
+<td markdown="span"></td>
 <td markdown="span">|</td>
+<td markdown="span"></td>
+<td markdown="span"></td>
+<td markdown="span"></td>
+<td markdown="span"></td>
 <td markdown="span">x</td>
 <td markdown="span">x</td>
-<td markdown="span">x</td>
-<td markdown="span">x</td>
-<td markdown="span">x</td>
-<td markdown="span">x</td>
-<td markdown="span">x</td>
-<td markdown="span">x</td>
+<td markdown="span"></td>
+<td markdown="span"></td>
 <td markdown="span">|</td>
 <td markdown="span">Riverside, Lakeside</td>
 </tr>
