@@ -40,6 +40,19 @@ Oranges | A spherical, orange-colored sweet ... | Fruit    | Navel
 <tr>
 <td markdown="span">x</td>
 <td markdown="span">x</td>
+<td markdown="span">x</td>
+<td markdown="span">x</td>
+<td markdown="span">x</td>
+<td markdown="span">x</td>
+<td markdown="span">x</td>
+<td markdown="span">x</td>
+<td markdown="span">x</td>
+<td markdown="span">x</td>
+<td markdown="span">x</td>
+<td markdown="span">x</td>
+<td markdown="span">x</td>
+<td markdown="span">x</td>
+<td markdown="span">x</td>
 </tr>
 </tbody>
 </table>
