@@ -38,8 +38,8 @@ Oranges | A spherical, orange-colored sweet ... | Fruit    | Navel
 </thead>
 <tbody>
 <tr>
-<td markdown="span">First column **fields**</td>
-<td markdown="span">Some descriptive text. This is a markdown link to [Google](http://google.com). Or see [some link][mydoc_tags].</td>
+<td markdown="span">x</td>
+<td markdown="span">x</td>
 </tr>
 </tbody>
 </table>
